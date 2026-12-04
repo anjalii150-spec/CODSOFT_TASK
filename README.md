@@ -4,9 +4,9 @@ This repository contains the Python projects completed as part of my **CodSoft P
 
 The projects helped me improve my Python programming skills, understand problem-solving techniques, and gain practical experience by building interactive applications.
 
-## Projects
+ Projects
 
-### 1. Rule-Based Chatbot – Sparky
+1. Rule-Based Chatbot – Sparky
 A simple interactive chatbot developed using Python.
 
 **Features:**
@@ -20,7 +20,7 @@ A simple interactive chatbot developed using Python.
 
 **Technologies:** Python, Random, Datetime, Difflib.
 
-### 2. Book Recommendation System
+2. Book Recommendation System
 A genre-based book recommendation system that suggests books according to the user's interests.
 
 **Features:**
@@ -33,7 +33,7 @@ A genre-based book recommendation system that suggests books according to the us
 
 **Technologies:** Python, Sorting, Lists, Dictionaries.
 
-### 3. Tic-Tac-Toe AI Game
+3. Tic-Tac-Toe AI Game
 An interactive Tic-Tac-Toe game developed using Python and Tkinter.
 
 **Features:**
@@ -47,14 +47,14 @@ An interactive Tic-Tac-Toe game developed using Python and Tkinter.
 
 **Technologies:** Python, Tkinter, Random, Minimax Algorithm, Alpha-Beta Pruning.
 
-## Technologies Used
+Technologies Used
 
 - Python 3
 - Tkinter
 - Python Standard Library
 - Basic Data Structures and Algorithms
 
-## Project Structure
+Project Structure
 
 ```text
 CODSOFT_TASK/
@@ -66,9 +66,9 @@ CODSOFT_TASK/
 └── README.md
 ```
 
-## How to Run the Projects
+How to Run the Projects
 
-### Step 1: Clone the Repository
+Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/anjalii150-spec/CODSOFT_TASK.git
@@ -80,7 +80,7 @@ git clone https://github.com/anjalii150-spec/CODSOFT_TASK.git
 cd CODSOFT_TASK
 ```
 
-### Step 3: Run Any Project
+Step 3: Run Any Project
 
 **Task 1 – Chatbot**
 ```bash
@@ -97,14 +97,14 @@ python taskno2.py
 python taskno3.py
 ```
 
-## Requirements
+Requirements
 
 - Python 3.x
 - Tkinter (required for the Tic-Tac-Toe GUI)
 
 No additional Python packages are required. The projects primarily use Python's built-in libraries.
 
-## What I Learned
+What I Learned
 
 Through these projects, I gained practical experience in:
 
@@ -116,7 +116,7 @@ Through these projects, I gained practical experience in:
 - GUI development using Tkinter.
 - Problem-solving and debugging.
 
-## Acknowledgement
+Acknowledgement
 
 I would like to thank **CodSoft** for providing me with this internship opportunity and allowing me to improve my programming skills through practical projects.
 
