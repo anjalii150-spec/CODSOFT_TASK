@@ -1,4 +1,3 @@
-# CODSOFT_TASK
 # CODSOFT Python Programming Internship Tasks
 
 This repository contains the Python projects completed as part of my **CodSoft Python Programming Internship**.
@@ -57,7 +56,7 @@ An interactive Tic-Tac-Toe game developed using Python and Tkinter.
 
 ## Project Structure
 
-text
+```text
 CODSOFT_TASK/
 │
 ├── taskno1.py    # Rule-Based Chatbot
@@ -65,12 +64,13 @@ CODSOFT_TASK/
 ├── taskno3.py    # Tic-Tac-Toe AI Game
 │
 └── README.md
-
+```
 
 ## How to Run the Projects
 
 ### Step 1: Clone the Repository
-bash
+
+```bash
 git clone https://github.com/anjalii150-spec/CODSOFT_TASK.git
 ```
 
